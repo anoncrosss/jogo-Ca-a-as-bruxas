@@ -1,0 +1,92 @@
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Cryptaris</title>
+    <style>
+      body {
+        background-color: black;
+      }
+      img {
+        width: 80%;
+        max-width: 800px;
+        margin: 10px auto;
+        display: block;
+        border: green 3px solid;
+      }
+      .a {
+        font-size: 50px;
+        color: white;
+        text-align: center;
+      }
+      .b {
+        font-size: 20px;
+        color: green;
+        text-align: center;
+      }
+      .c {
+        width: 10%;
+        border: solid wheat 1px;
+        border-radius: 140px;
+        margin-left: 10px;
+      }
+      .tag {
+        font-size: 15px;
+        color: white;
+        text-decoration: none;
+        background: green;
+        border: solid 3px black;
+        border-radius: 20px;
+        padding: 25px;
+        transition: background 0.3s;
+        margin-left: 10px;
+      }
+      .tag:hover {
+        background: green;
+        color: black;
+      }
+      .tag {
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="https://i.top4top.io/p_35027tqnu1.jpg" alt="Alg">
+    <br><br>
+    <h1 class="a typewriter" data-text="Hackeado por Anon Cross e Alta Culpula Anonymous Brasil"></h1>
+    <br>
+    <p class="b typewriter" data-text="Olá, você sentiu nossa falta?"></p>
+    <br>
+    <p class="b typewriter" data-text="Infelizmente, não há segurança aqui. Vocês foram hackeados. Da próxima vez, tentem não nos provocar."></p>
+    <br>
+    <p class="b typewriter" data-text="Nós somos Anonymous. Somos Legião. Não perdoamos. Não esquecemos. Esperem por nós."></p>
+    <br>
+    <p class="b typewriter" data-text="Anonymous"></p>
+    <br>
+    <p class="b typewriter" data-text="Legião."></p>
+    <br><br>
+    <a class="tag" target="_blank" href="https://telegram.oficial.cam/tme/03-08-25-FORA-CORRUPTOS">Follow us in : Telegram</a>
+    <br><br>
+
+    <div class="audio-only">
+      <iframe width="0" height="0" src="https://www.youtube.com/embed/wzHM3HPxvbM?autoplay=1" 
+      frameborder="0" allow="autoplay" allowfullscreen></iframe>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function() {
+        const elements = document.querySelectorAll(".typewriter");
+        let delay = 0;
+        elements.forEach(el => {
+          const text = el.getAttribute("data-text");
+          el.textContent = "";
+          [...text].forEach((char, i) => {
+            setTimeout(() => {
+              el.textContent += char;
+            }, delay + i * 50);
+          });
+          delay += text.length * 50 + 500;
+        });
+      });
+    </script>
+  </body>
+</html>
